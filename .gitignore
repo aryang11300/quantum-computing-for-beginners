@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+# Never commit credentials
+.env
+*apikey*.json
+qiskit-ibm.json
